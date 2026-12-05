@@ -1,53 +1,39 @@
-## Delivery pipeline
+<div align="center">
 
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=yamin-h"><img src="https://www.gitskins.com/api/section/hero?username=yamin-h&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168386743%3Fu%3D5f4b29dfa5f70febad3e14b2a08150432ee4045a%26v%3D4" alt="yamin-h hero visual" /></a>
+<p>
+  <a href="https://portfolio-mac-nzintuv7k-yamin-hs-projects.vercel.app/">
+    <img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/hero.svg" width="100%" alt="Pixel-art room: the window shows live weather, the monitor scrolls the latest commits, the shelf holds a book per language, and a cat sleeps on the floor" />
+  </a>
 </p>
 
-**Yamin Hossain** · Frontend or full-stack engineer
+<sub>The window shows the weather in Bangladesh right now. The monitor scrolls my latest commits. The shelf holds a book for each language I write. The cat is asleep, please don't wake it.</sub>
 
-## Operating principles
-
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = Bangladesh
-PUBLIC_REPOS = 47
-COMMUNITY   = 2 followers</code></pre>
-
-Fullstack AI Engineer
-
-## Uptime in motion
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=yamin-h&theme=github-dark" alt="yamin-h contribution activity" />
+<p>
+  <a href="https://github.com/yamin-h"><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/btn-github.svg" height="46" alt="GitHub" /></a>
+  &nbsp;&nbsp;
+  <a href="https://portfolio-mac-nzintuv7k-yamin-hs-projects.vercel.app/"><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/btn-website.svg" height="46" alt="Website" /></a>
 </p>
 
-## Service signals
+<p><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/about.svg" width="100%" alt="About Yamin Hossain, Fullstack AI Engineer" /></p>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=yamin-h&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168386743%3Fu%3D5f4b29dfa5f70febad3e14b2a08150432ee4045a%26v%3D4" alt="yamin-h stats visual" />
-</p>
+<p><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/stats.svg" width="100%" alt="Commits, pull requests, stars and best streak" /></p>
 
-<p><code>440 contributions</code> · <code>0 day streak</code></p>
+<p><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/projects.svg" width="100%" alt="Featured projects" /></p>
 
-## Infrastructure shipped
+<p><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/activity.svg" width="100%" alt="Contribution activity heatmap and streaks" /></p>
 
-- **[ai-pr-reviewer-yamin](https://github.com/yamin-H/ai-pr-reviewer-yamin)** — Featured public work · ⭐ 1
-- **[Bug-Reproducer-Autonomous-AI-Agent](https://github.com/yamin-H/Bug-Reproducer-Autonomous-AI-Agent)** — Built a full-stack AI agent that autonomously reproduces GitHub bugs,    writes tests, generates fixes, and opens PRs · ⭐ 1
+<p><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/stack.svg" width="100%" alt="Language experience bars and equipped tools" /></p>
 
-## Platform toolkit
+<details>
+<summary>Plain-text version</summary>
 
-<p><code>yamin-h@github:~$ toolbox --list</code></p>
+**Yamin Hossain** · Fullstack AI Engineer · Bangladesh
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=yamin-h&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168386743%3Fu%3D5f4b29dfa5f70febad3e14b2a08150432ee4045a%26v%3D4" alt="yamin-h stack visual" />
-</p>
+- [ai-pr-reviewer-yamin](https://github.com/yamin-H/ai-pr-reviewer-yamin) · featured public work
+- [Bug-Reproducer-Autonomous-AI-Agent](https://github.com/yamin-H/Bug-Reproducer-Autonomous-AI-Agent) · full-stack AI agent that reproduces GitHub bugs, writes tests, generates fixes and opens PRs
 
-## Keep it moving
+[GitHub](https://github.com/yamin-h) · [Website](https://portfolio-mac-nzintuv7k-yamin-hs-projects.vercel.app/)
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=yamin-h&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F168386743%3Fu%3D5f4b29dfa5f70febad3e14b2a08150432ee4045a%26v%3D4" alt="yamin-h social visual" />
-</p>
+</details>
 
-<a href="https://github.com/yamin-h">GitHub</a> · <a href="https://portfolio-mac-nzintuv7k-yamin-hs-projects.vercel.app/">Website</a>
-
-<p align="center"><sub>Yamin Hossain · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=yamin-h">GitSkins</a></sub></p>
+</div>
