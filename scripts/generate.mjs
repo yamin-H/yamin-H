@@ -14,7 +14,7 @@ const CFG = {
     buttons: [
     { file: "btn-linkedin", label: "LINKEDIN", color: "#4aa8ff" },
     { file: "btn-website", label: "WEBSITE", color: "#4ade80" },
-  ],,
+  ],
 };
 
 /* ═══════════════ HELPERS ═══════════════ */
