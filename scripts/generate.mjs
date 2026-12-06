@@ -11,7 +11,7 @@ const CFG = {
   country: "Bangladesh",
   city: { lat: 23.8103, lon: 90.4125, tz: "Asia/Dhaka" }, // ← window weather + wall clock: put YOUR city here
   stack: ["TypeScript", "Python", "React", "Next.js", "Node.js", "Docker", "PostgreSQL", "LangChain", "OpenAI", "Git"], // ← edit
-    buttons: [
+  buttons: [
     { file: "btn-linkedin", label: "LINKEDIN", color: "#4aa8ff" },
     { file: "btn-website", label: "WEBSITE", color: "#4ade80" },
   ],
