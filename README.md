@@ -1,7 +1,7 @@
 <div align="center">
 
 <p>
-  <a href="https://portfolio-mac-nzintuv7k-yamin-hs-projects.vercel.app/">
+  <a href="https://portfolio-g9r41.vercel.app/">
     <img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/hero.svg" width="100%" alt="Pixel-art room: the window shows live weather, the monitor scrolls the latest commits, the shelf holds a book per language, and a cat sleeps on the floor" />
   </a>
 </p>
@@ -9,9 +9,9 @@
 <sub>The window shows the weather in Bangladesh right now. The monitor scrolls my latest commits. The shelf holds a book for each language I write. The cat is asleep, please don't wake it.</sub>
 
 <p>
-  <a href="https://github.com/yamin-h"><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/btn-github.svg" height="46" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/yamin-hossain-n/"><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
   &nbsp;&nbsp;
-  <a href="https://portfolio-mac-nzintuv7k-yamin-hs-projects.vercel.app/"><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/btn-website.svg" height="46" alt="Website" /></a>
+  <a href="https://portfolio-g9r41.vercel.app/"><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/btn-website.svg" height="46" alt="Website" /></a>
 </p>
 
 <p><img src="https://raw.githubusercontent.com/yamin-H/yamin-H/output/about.svg" width="100%" alt="About Yamin Hossain, Fullstack AI Engineer" /></p>
@@ -32,7 +32,7 @@
 - [ai-pr-reviewer-yamin](https://github.com/yamin-H/ai-pr-reviewer-yamin) · featured public work
 - [Bug-Reproducer-Autonomous-AI-Agent](https://github.com/yamin-H/Bug-Reproducer-Autonomous-AI-Agent) · full-stack AI agent that reproduces GitHub bugs, writes tests, generates fixes and opens PRs
 
-[GitHub](https://github.com/yamin-h) · [Website](https://portfolio-mac-nzintuv7k-yamin-hs-projects.vercel.app/)
+[LinkedIn](https://www.linkedin.com/in/yamin-hossain-n/) · [Website](https://portfolio-g9r41.vercel.app/)
 
 </details>
 
